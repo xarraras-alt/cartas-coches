@@ -2,14 +2,14 @@
 
 ## 🎯 Objetivos
 
-**Saber:**
+Saber:
 * definir y utilizar constantes y atributos (variables de instancia) dentro de una clase
 * definir constructores
 * definir y utilizar parámetros en los constructores y métodos
 * definir métodos accesores y mutadores
 * usar las sentencias de asignación y escritura
-* construir una sentencia `if`
-* construir una sentencia `switch`
+* construir una sentencia if
+* construir una sentencia switch
 * expresar el algoritmo correspondiente a un método
 
 ---
@@ -39,13 +39,13 @@ Nombre del jugador 4: Eduardo
 |Consumo 100km: 9.5 l  |
 |----------------------|
 Aitor, elige característica
-1. Motor 2. Potencia 3. Velocidad 4. Consumo 
+1. Motor   2. Potencia   3. Velocidad   4. Consumo 
 Característica [1-4]: 3
 |----------------------|----------------------|----------------------|----------------------|
-|Rover Sterling        |Emelba Siete          |Fiat Croma 2000 i.e. |Nissan Sunny          |
+|Rover Sterling        |Emelba Siete          |Fiat Croma 2000 i.e.  |Nissan Sunny          |
 |----------------------|----------------------|----------------------|----------------------|
 |Motor: 2494 cc        |Motor: 1461 cc        |Motor: 1995 cc        |Motor: 1585 cc        |
-|Potencia: 167 CV      |Potencia: 86 CV        |Potencia: 120 CV      |Potencia: 73 CV        |
+|Potencia: 167 CV      |Potencia: 86 CV       |Potencia: 120 CV      |Potencia: 73 CV       |
 |Velocidad: 211 km/h   |Velocidad: 160 km/h   |Velocidad: 195 km/h   |Velocidad: 160 km/h   |
 |Consumo 100km: 9.5 l  |Consumo 100km: 13.0 l |Consumo 100km: 11.0 l |Consumo 100km: 8.7 l  |
 |----------------------|----------------------|----------------------|----------------------|
@@ -59,13 +59,13 @@ Ganador(es) de la jugada: Aitor
 |Consumo 100km: 9.8 l  |
 |----------------------|
 Alba, elige característica
-1. Motor 2. Potencia 3. Velocidad 4. Consumo 
+1. Motor   2. Potencia   3. Velocidad   4. Consumo 
 Característica [1-4]: 3
 |----------------------|----------------------|----------------------|----------------------|
 |Fiat Tipo 1.6ie       |Peugeot 405 1.9i      |Renault 19 1.8i       |BMW 318i              |
 |----------------------|----------------------|----------------------|----------------------|
 |Motor: 1581 cc        |Motor: 1905 cc        |Motor: 1764 cc        |Motor: 1796 cc        |
-|Potencia: 110 CV      |Potencia: 130 CV      |Potencia: 95 CV        |Potencia: 113 CV      |
+|Potencia: 110 CV      |Potencia: 130 CV      |Potencia: 95 CV       |Potencia: 113 CV      |
 |Velocidad: 200 km/h   |Velocidad: 200 km/h   |Velocidad: 200 km/h   |Velocidad: 200 km/h   |
 |Consumo 100km: 9.8 l  |Consumo 100km: 9.8 l  |Consumo 100km: 9.8 l  |Consumo 100km: 9.8 l  |
 |----------------------|----------------------|----------------------|----------------------|
@@ -79,7 +79,7 @@ Ganador(es) de la jugada: Aitor Alba Spyros Eduardo
 |Consumo 100km: 9.8 l  |
 |----------------------|
 Spyros, elige característica
-1. Motor 2. Potencia 3. Velocidad 4. Consumo 
+1. Motor   2. Potencia   3. Velocidad   4. Consumo 
 Característica [1-4]: 2
 |----------------------|----------------------|----------------------|----------------------|
 |Volvo 780             |Opel Omega 2.0i       |Citroen ZX 1.9i       |Ford Sierra 2.0i      |
@@ -99,13 +99,13 @@ Ganador(es) de la jugada: Aitor
 |Consumo 100km: 11.2 l |
 |----------------------|
 Eduardo, elige característica
-1. Motor 2. Potencia 3. Velocidad 4. Consumo 
+1. Motor   2. Potencia   3. Velocidad   4. Consumo 
 Característica [1-4]: 4
 |----------------------|----------------------|----------------------|----------------------|
 |Jaguar XJ 6 3.6       |Mercury Sable         |Seat Ibiza 1.5 GLX    |Audi 80 Quattro       |
 |----------------------|----------------------|----------------------|----------------------|
 |Motor: 3590 cc        |Motor: 2513 cc        |Motor: 1461 cc        |Motor: 1847 cc        |
-|Potencia: 221 CV      |Potencia: 102 CV      |Potencia: 85 CV        |Potencia: 113 CV      |
+|Potencia: 221 CV      |Potencia: 102 CV      |Potencia: 85 CV       |Potencia: 113 CV      |
 |Velocidad: 219 km/h   |Velocidad: 185 km/h   |Velocidad: 168 km/h   |Velocidad: 193 km/h   |
 |Consumo 100km: 13.5 l |Consumo 100km: 13.5 l |Consumo 100km: 9.5 l  |Consumo 100km: 11.2 l |
 |----------------------|----------------------|----------------------|----------------------|
@@ -127,54 +127,41 @@ Se han identificado seis clases para que este juego funcione. La clase `Main` se
 
 Para probar estas clases se han facilitado clases con los mismos nombres y el prefijo `Test` para irse dando cuenta de la importancia del desarrollo de pruebas y las ventajas que nos aportarán las pruebas unitarias.
 
-Las dependencias entre las clases principales, así como los atributos y los métodos que tienen se pueden observar en el siguiente diagrama de clases UML. (Puede ser que algún nombre cambie ligeramente.)
+Las dependencias entre las clases principales, así como los atributos y los métodos que tienen se pueden observar en el diagrama de clases UML del enunciado. *(Puede ser que algún nombre cambie ligeramente.)*
 
-### 📐 Diagrama de Clases (UML)
+### 📐 Resumen de Clases UML
 
 * **Main**
   * `+ void main(String[])`
-  * *Depende de:* `Juego`
-
 * **Juego**
   * `- Jugador jugador1`, `- Jugador jugador2`, `- Jugador jugador3`, `- Jugador jugador4`
   * `- Baraja baraja`
-  * `- int turno`
-  * `- int contador1`, `- int contador2`, `- int contador3`, `- int contador4`
+  * `- int turno`, `- int contador1`, `- int contador2`, `- int contador3`, `- int contador4`
   * `+ void presentacion()`, `+ void crearJugadores()`, `+ Jugador getJugador(int)`, `+ void setJugador(Jugador, int)`, `+ int getTurno()`, `+ void setTurno(int)`, `+ void repartirCartas()`, `+ void jugar()`, `+ void jugarJugada()`, `+ int pedirCaracteristica()`, `+ void actualizarContadores(int)`, `+ void mostrarGanadores(int)`, `+ void mostrarResultados()`
-  * *Usa / Contiene:* `Jugador`, `Baraja`, `Jugada`
-
 * **Jugador**
-  * `- String nombre`
-  * `- Carta carta1`, `- Carta carta2`, `- Carta carta3`, `- Carta carta4`
-  * `- int numeroCartas`
-  * `+ «Create» Jugador(String)`, `+ String getNombre()`, `+ int getNumeroCartas()`, `+ void meteCarta(Carta)`, `+ Carta sacaCarta()`
-  * *Contiene:* `Carta`
-
+  * `- String nombre`, `- Carta carta1`, `- Carta carta2`, `- Carta carta3`, `- Carta carta4`, `- int numeroCartas`
+  * `+ Jugador(String)`, `+ String getNombre()`, `+ int getNumeroCartas()`, `+ void meterCarta(Carta)`, `+ Carta sacarCarta()`
 * **Baraja**
-  * `- int NUM_CARTAS`
-  * `- int pos`
-  * `+ «Create» Baraja()`, `+ Carta sacarCarta()`, `+ int getNumeroCartasPendientes()`, `+ int getNumeroCartasSacadas()`, `+ int getNumeroCartasTotales()`
-  * *Crea:* `Carta`
-
+  * `- int NUM_CARTAS`, `- int pos`
+  * `+ Baraja()`, `+ Carta sacarCarta()`, `+ int getNumeroCartasPendientes()`, `+ int getNumeroCartasSacadas()`, `+ int getNumeroCartasTotales()`
 * **Jugada**
   * `+ int MOTOR`, `+ int POTENCIA`, `+ int VELOCIDAD`, `+ int CONSUMO`
   * `- Carta carta1`, `- Carta carta2`, `- Carta carta3`, `- Carta carta4`
-  * `+ «Create» Jugada(Carta, Carta, Carta, Carta)`, `+ int ganadores(int)`, `+ void pintaCartas()`, `+ void pintarCarta(int)`, `+ void pintaGanadoresCaracteristicas()`, `+ void pintaGanadores()`
-  * *Contiene:* `Carta`
-
+  * `+ Jugada(Carta, Carta, Carta, Carta)`, `+ int ganadores(int)`, `+ void pintaCartas()`, `+ void pintarCarta(int)`, `+ void pintaGanadoresCaracteristicas()`, `+ void pintaGanadores()`
 * **Carta**
   * `+ int MOTOR`, `+ int POTENCIA`, `+ int VELOCIDAD`, `+ int CONSUMO`
   * `- String nombre`, `- String pais`, `- int motor`, `- int potencia`, `- int velocidad`, `- double consumo`
-  * `+ «Create» Carta()`, `+ «Create» Carta(String, String, int, int, int, double)`, `+ String getNombre()`, `+ void setNombre(String)`, `+ String getPais()`, `+ void setPais(String)`, `+ int getMotor()`, `+ void setMotor(int)`, `+ int getPotencia()`, `+ void setPotencia(int)`, `+ int getVelocidad()`, `+ void setVelocidad(int)`, `+ double getConsumo()`, `+ void setConsumo(double)`, `+ boolean gana(Carta, int)`, `+ void pintar()`
+  * `+ Carta()`, `+ Carta(String, String, int, int, int, double)`, `+ String getNombre()`, `+ void setNombre(String)`, `+ String getPais()`, `+ void setPais(String)`, `+ int getMotor()`, `+ void setMotor(int)`, `+ int getPotencia()`, `+ void setPotencia(int)`, `+ int getVelocidad()`, `+ void setVelocidad(int)`, `+ double getConsumo()`, `+ void setConsumo(double)`, `+ boolean gana(Carta, int)`, `+ void pintar()`
 
 ---
 
 ## 💻 Implementación
 
 ### 🃏 Clase Carta
+
 Clase que representa una carta de un juego de cartas de coches.
 
-**Completa:**
+Completa:
 * **constantes** - Constantes que representan un valor numérico entero para las características de los centímetros cúbicos del motor, la potencia en caballos de vapor, la velocidad en kilómetros por hora y el consumo de combustible en litros a los 100 kilómetros.
 * **atributos** - Para cada carta de un coche: nombre, país, motor, potencia, velocidad y consumo.
 * **constructor1** - Constructor sin parámetros que inicializa los atributos a cadena vacía o 0 si es numérico.
@@ -195,9 +182,10 @@ Clase que representa una carta de un juego de cartas de coches.
 ```
 
 ### 🎴 Clase Baraja
+
 Clase que representa un mazo de cartas de coches. Por ahora sólo tiene 16 cartas y cada vez que se ejecuta el método `sacarCarta` devuelve una. Cada partida jugada que instancie `Baraja` sacará las mismas cartas en el mismo orden. De momento no utiliza ni arrays, ni listas, ni otro tipo de estructuras complejas. No se pueden revolver.
 
-**Completa:**
+Completa:
 * **constante** - El número de cartas que tiene la baraja.
 * **atributos** - Posición de la carta que se ha sacado.
 * **constructor** - Constructor sin parámetros que inicializa la posición a cero.
@@ -205,9 +193,10 @@ Clase que representa un mazo de cartas de coches. Por ahora sólo tiene 16 carta
 * **getters** - métodos que devuelven el número de cartas pendientes, el número de cartas sacadas y el número total de cartas del que consta la baraja. Valores derivados de la constante y el atributo.
 
 ### ⚔️ Clase Jugada
+
 Clase que representa una jugada del juego de cartas de coches.
 
-**Completa:**
+Completa:
 * **constantes** - Constantes que representan un valor numérico entero para las características de los centímetros cúbicos del motor, la potencia en caballos de vapor, la velocidad en kilómetros por hora y el consumo de combustible en litros a los 100 kilómetros. Deben ser las mismas constantes de la clase `Carta`. Más adelante en el curso veremos como definir las constantes de configuración de un programa.
 * **atributos** - La clase consta de cuatro atributos de tipo `Carta`.
 * **constructor** - Asigna las cartas pasadas como parámetros a los atributos.
@@ -215,9 +204,10 @@ Clase que representa una jugada del juego de cartas de coches.
 * **`public void pintarCarta(int numero)`** - Pinta la carta que se le pasa como parámetro. Utiliza el método `pintar()` de la clase `Carta`.
 
 ### 🧑 Clase Jugador
+
 Clase que representa a un jugador de un juego de cartas de coches. Tiene un nombre y 4 cartas, junto con un contador de cartas. El jugador puede sacar una carta si tiene cartas y meter una carta si tiene menos de 4 cartas. La lógica de sacar y meter cartas es de tipo LIFO (Last In First Out) o pila.
 
-**Completa:**
+Completa:
 * **atributos** - Para el nombre, las cuatro cartas y el número de cartas.
 * **constructor** - Asigna el nombre del jugador al valor pasado como parámetro e inicializa el número de cartas a cero.
 * **getters** - Del nombre del jugador y el número de cartas.
@@ -225,9 +215,10 @@ Clase que representa a un jugador de un juego de cartas de coches. Tiene un nomb
 * **`public Carta sacarCarta()`** - Devuelve la carta que saca el jugador dependiendo de las cartas que tenga. Si tiene N cartas, devuelve la cartaN y la pone a `null`, siendo N un valor de 1 a 4. Decrementa el número de cartas.
 
 ### 🎲 Clase Juego
+
 Clase que representa un juego de cartas de coches que tiene todos los elementos necesarios para jugar una partida completa según las reglas establecidas.
 
-**Completa:**
+Completa:
 * **atributos** - Para cuatro jugadores, una baraja, y unos valores enteros que representan el turno y los contadores de cada jugador que indican cuántas veces han ganado.
 * **`public Jugador getJugador(int numeroJugador)`** - Devuelve el jugador que se pasa como parámetro.
 * **`public void setJugador(Jugador jugador, int numeroJugador)`** - Asigna el jugador que se pasa como parámetro al atributo correspondiente en base al número de jugador.
@@ -358,7 +349,7 @@ Ford Sierra 2.0i
 Audi 80 Quattro
 Turno: 0
 Jugador1, elige característica
-1. Motor 2. Potencia 3. Velocidad 4. Consumo 
+1. Motor   2. Potencia   3. Velocidad   4. Consumo 
 Característica [1-4]: 1
 Característica: 1
 Ganador(es) de la jugada: Jugador1 
@@ -376,13 +367,13 @@ Ganador(es) de la jugada: Jugador1 Jugador2 Jugador3 Jugador4
 |Consumo 100km: 9.5 l  |
 |----------------------|
 Jugador1, elige característica
-1. Motor 2. Potencia 3. Velocidad 4. Consumo 
+1. Motor   2. Potencia   3. Velocidad   4. Consumo 
 Característica [1-4]: 2
 |----------------------|----------------------|----------------------|----------------------|
-|Rover Sterling        |Emelba Siete          |Fiat Croma 2000 i.e. |Nissan Sunny          |
+|Rover Sterling        |Emelba Siete          |Fiat Croma 2000 i.e.  |Nissan Sunny          |
 |----------------------|----------------------|----------------------|----------------------|
 |Motor: 2494 cc        |Motor: 1461 cc        |Motor: 1995 cc        |Motor: 1585 cc        |
-|Potencia: 167 CV      |Potencia: 86 CV        |Potencia: 120 CV      |Potencia: 73 CV        |
+|Potencia: 167 CV      |Potencia: 86 CV       |Potencia: 120 CV      |Potencia: 73 CV       |
 |Velocidad: 211 km/h   |Velocidad: 160 km/h   |Velocidad: 195 km/h   |Velocidad: 160 km/h   |
 |Consumo 100km: 9.5 l  |Consumo 100km: 13.0 l |Consumo 100km: 11.0 l |Consumo 100km: 8.7 l  |
 |----------------------|----------------------|----------------------|----------------------|

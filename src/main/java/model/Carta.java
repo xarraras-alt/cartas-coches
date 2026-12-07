@@ -1,3 +1,5 @@
+package model;
+
 /**
  * Clase que representa una carta de un juego de cartas de coches
  */
@@ -22,7 +24,7 @@ public class Carta {
      */
 
     public Carta() {
-        // TODO 13: Carta 1
+        // TODO 13: model.Carta 1
         this("", "", 0, 0, 0, 0);
     }
 
@@ -36,7 +38,7 @@ public class Carta {
      * @param consumo Consumo en litros a los 100 km
      */
     public Carta(String nombre, String pais, int motor, int potencia, int velocidad, double consumo) {
-        // TODO 14: Carta 2
+        // TODO 14: model.Carta 2
         this.nombre = nombre;
         this.pais = pais;
         this.motor = motor;
@@ -97,7 +99,7 @@ public class Carta {
 
     /**
      * Compara la carta actual con otra carta
-     * @param otra Carta con la que comparar
+     * @param otra model.Carta con la que comparar
      * @param caracteristica Característica a comparar, valores de 1 a 4
      * @return true si la carta actual gana o empata a la otra, false en caso contrario
      */

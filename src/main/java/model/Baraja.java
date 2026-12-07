@@ -1,7 +1,9 @@
+package model;
+
 /**
  * Clase que representa un mazo de cartas de coches.
  * Por ahora solo tiene 16 cartas y cada vez que se ejecuta el método sacarCarta devuelve una distinta.
- * Cada partida jugada que instancie Baraja sacará las mismas cartas en el mismo orden.
+ * Cada partida jugada que instancie model.Baraja sacará las mismas cartas en el mismo orden.
  * De momento no utiliza ni arrays, ni listas, ni otro tipo de estructuras complejas.
  * No se pueden revolver.
  */
@@ -19,13 +21,13 @@ public class Baraja {
      * Constructor por defecto, inicializa la posición de la carta a sacar a 0
      */
     public Baraja() {
-        // TODO 23: Baraja
+        // TODO 23: model.Baraja
         pos = 0;
     }
 
     /**
      * Método que saca una carta de la baraja. Incrementa la posición de la carta y devuelve la carta correspondiente.
-     * @return Carta sacada de la baraja según la posición
+     * @return model.Carta sacada de la baraja según la posición
      */
     public Carta sacarCarta() {
         // TODO 24: sacarCarta
