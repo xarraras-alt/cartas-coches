@@ -1,26 +1,28 @@
+package test;
+
 public class TestJugador {
 //
 //    public static void main(String[] args) {
-//        Jugador jugador1 = new Jugador("Jugador 1");
+//        model.Jugador jugador1 = new model.Jugador("model.Jugador 1");
 //        System.out.println("Nombre del jugador: " + jugador1.getNombre());
 //        System.out.println("Número de cartas: " + jugador1.getNumeroCartas());
-//        Carta carta1 = new Carta();
-//        carta1.setNombre("Carta 1");
+//        model.Carta carta1 = new model.Carta();
+//        carta1.setNombre("model.Carta 1");
 //        System.out.println("Metiendo carta: " + carta1.getNombre());
 //        jugador1.meterCarta(carta1);
 //        System.out.println("Número de cartas: " + jugador1.getNumeroCartas());
-//        Carta carta2 = new Carta();
-//        carta2.setNombre("Carta 2");
+//        model.Carta carta2 = new model.Carta();
+//        carta2.setNombre("model.Carta 2");
 //        System.out.println("Metiendo carta: " + carta2.getNombre());
 //        jugador1.meterCarta(carta2);
 //        System.out.println("Número de cartas: " + jugador1.getNumeroCartas());
-//        Carta carta3 = new Carta();
-//        carta3.setNombre("Carta 3");
+//        model.Carta carta3 = new model.Carta();
+//        carta3.setNombre("model.Carta 3");
 //        System.out.println("Metiendo carta: " + carta3.getNombre());
 //        jugador1.meterCarta(carta3);
 //        System.out.println("Número de cartas: " + jugador1.getNumeroCartas());
-//        Carta carta4 = new Carta();
-//        carta4.setNombre("Carta 4");
+//        model.Carta carta4 = new model.Carta();
+//        carta4.setNombre("model.Carta 4");
 //        System.out.println("Metiendo carta: " + carta4.getNombre());
 //        jugador1.meterCarta(carta4);
 //        System.out.println("Número de cartas: " + jugador1.getNumeroCartas());
