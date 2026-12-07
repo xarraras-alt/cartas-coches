@@ -1,18 +1,18 @@
 @startuml
-class model.Jugador {
+class Jugador {
 - String nombre
-- model.Carta carta1
-- model.Carta carta2
-- model.Carta carta3
-- model.Carta carta4
+- Carta carta1
+- Carta carta2
+- Carta carta3
+- Carta carta4
 - int numeroCartas
-+ <<Create>> model.Jugador(String)
++ <<Create>> Jugador(String)
 + String getNombre()
 + int getNumeroCartas()
-+ void meteCarta(model.Carta)
-+ model.Carta sacaCarta()
++ void meteCarta(Carta)
++ Carta sacaCarta()
 }
-class model.Carta {
+class Carta {
 + int MOTOR
 + int POTENCIA
 + int VELOCIDAD
@@ -23,8 +23,8 @@ class model.Carta {
 - int potencia
 - int velocidad
 - double consumo
-+ <<Create>> model.Carta()
-+ <<Create>> model.Carta(String,String,int,int,int,double)
++ <<Create>> Carta()
++ <<Create>> Carta(String,String,int,int,int,double)
 + String getNombre()
 + void setNombre(String)
 + String getPais()
@@ -37,15 +37,15 @@ class model.Carta {
 + void setVelocidad(int)
 + double getConsumo()
 + void setConsumo(double)
-+ boolean gana(model.Carta,int)
++ boolean gana(Carta,int)
 + void pintar()
 }
-class model.Juego {
-- model.Jugador jugador1
-- model.Jugador jugador2
-- model.Jugador jugador3
-- model.Jugador jugador4
-- model.Baraja baraja
+class Juego {
+- Jugador jugador1
+- Jugador jugador2
+- Jugador jugador3
+- Jugador jugador4
+- Baraja baraja
 - int turno
 - int contador1
 - int contador2
@@ -53,8 +53,8 @@ class model.Juego {
 - int contador4
 + void presentacion()
 + void crearJugadores()
-+ model.Jugador getJugador(int)
-+ void setJugador(model.Jugador,int)
++ Jugador getJugador(int)
++ void setJugador(Jugador,int)
 + int getTurno()
 + void setTurno(int)
 + void repartirCartas()
@@ -65,39 +65,39 @@ class model.Juego {
 + void mostrarGanadores(int)
 + void mostrarResultados()
 }
-class model.Baraja {
+class Baraja {
 - int NUM_CARTAS
 - int pos
-+ <<Create>> model.Baraja()
-+ model.Carta sacarCarta()
++ <<Create>> Baraja()
++ Carta sacarCarta()
 + int getNumeroCartasPendientes()
 + int getNumeroCartasSacadas()
 + int getNumeroCartasTotales()
 }
-class app.Main {
+class Main {
 + {static} void main(String[])
 }
-class model.Jugada {
+class Jugada {
 + int MOTOR
 + int POTENCIA
 + int VELOCIDAD
 + int CONSUMO
-- model.Carta carta1
-- model.Carta carta2
-- model.Carta carta3
-- model.Carta carta4
-+ <<Create>> model.Jugada(model.Carta,model.Carta,model.Carta,model.Carta)
+- Carta carta1
+- Carta carta2
+- Carta carta3
+- Carta carta4
++ <<Create>> Jugada(Carta,Carta,Carta,Carta)
 + int ganadores(int)
 + void pintaCartas()
 + void pintarCarta(int)
 + void pintaGanadoresCaracteristicas()
 + void pintaGanadores()
 }
-app.Main .right.> model.Juego
-model.Juego --> model.Baraja
-model.Juego --> model.Jugador
-model.Juego ..> model.Jugada
-model.Jugador --> model.Carta
-model.Jugada --> model.Carta
-model.Baraja ..> model.Carta
+Main .right.> Juego
+Juego --> Baraja
+Juego --> Jugador
+Juego ..> Jugada
+Jugador --> Carta
+Jugada --> Carta
+Baraja ..> Carta
 @enduml

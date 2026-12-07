@@ -1,5 +1,3 @@
-package model;
-
 /**
  * Clase que representa una jugada del juego de cartas de coches.
  */
@@ -18,10 +16,10 @@ public class Jugada {
     private Carta carta4;
 
     /**
-     * Constructor de la clase model.Jugada
+     * Constructor de la clase Jugada
      */
     public Jugada(Carta carta1, Carta carta2, Carta carta3, Carta carta4) {
-        // TODO 33: model.Jugada
+        // TODO 33: Jugada
         this.carta1 = carta1;
         this.carta2 = carta2;
         this.carta3 = carta3;
@@ -120,7 +118,7 @@ public class Jugada {
 
     /**
      * Pinta la carta que se le pasa como parámetro.
-     * Utiliza el método pintar() de la clase model.Carta.
+     * Utiliza el método pintar() de la clase Carta.
      * @param numero
      */
     public void pintarCarta(int numero) {

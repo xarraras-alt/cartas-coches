@@ -1,5 +1,3 @@
-package model;
-
 /**
  * Clase que representa un juego de cartas de coches que tiene todos los elementos
  * necesarios para jugar una partida completa según las reglas establecidas.
@@ -25,25 +23,25 @@ public class Juego {
      * Crea los jugadores del juego. Pide el nombre de cada uno de ellos por teclado.
      */
     public void crearJugadores() {
-        // TODO 52: Descomentar y adaptar el código a los atributos de la clase model.Juego
+        // TODO 52: Descomentar y adaptar el código a los atributos de la clase Juego
 //        Scanner teclado = new Scanner(System.in);
 //        String nombre;
 //
 //        System.out.print("Nombre del jugador 1: ");
 //        nombre = teclado.nextLine();
-//        jugador1 = new model.Jugador(nombre);
+//        jugador1 = new Jugador(nombre);
 //
 //        System.out.print("Nombre del jugador 2: ");
 //        nombre = teclado.nextLine();
-//        jugador2 = new model.Jugador(nombre);
+//        jugador2 = new Jugador(nombre);
 //
 //        System.out.print("Nombre del jugador 3: ");
 //        nombre = teclado.nextLine();
-//        jugador3 = new model.Jugador(nombre);
+//        jugador3 = new Jugador(nombre);
 //
 //        System.out.print("Nombre del jugador 4: ");
 //        nombre = teclado.nextLine();
-//        jugador4 = new model.Jugador(nombre);
+//        jugador4 = new Jugador(nombre);
     }
 
     /**
@@ -58,7 +56,7 @@ public class Juego {
 
     /**
      * Asigna el jugador que se pasa como parámetro al atributo correspondiente en base al número de jugador.
-     * @param jugador referencia a una instancia de model.Jugador
+     * @param jugador referencia a una instancia de Jugador
      * @param numeroJugador número del jugador al que corresponde del 1 al 4
      */
     public void setJugador(Jugador jugador, int numeroJugador) {
@@ -118,7 +116,7 @@ public class Juego {
      * @return número de la característica
      */
     public int pedirCaracteristica() {
-        // TODO 57: Descomentar y adaptar el código a los atributos de la clase model.Juego
+        // TODO 57: Descomentar y adaptar el código a los atributos de la clase Juego
 //        String nombre = getJugador(turno).getNombre();
 //        System.out.println(nombre + ", elige característica");
 //        Scanner teclado = new Scanner(System.in);

@@ -1,7 +1,5 @@
-package model;
-
 /**
- * Clase model.Jugador que representa a un jugador de un juego de cartas de coches.
+ * Clase Jugador que representa a un jugador de un juego de cartas de coches.
  * Tiene un nombre y 4 cartas, junto con un contador de cartas.
  * El jugador puede sacar una carta si tiene cartas y
  * meter una carta si tiene menos de 4 cartas.
@@ -9,17 +7,14 @@ package model;
  */
 public class Jugador {
 
-    // region Atributos
     // TODO 41: atributos
 
-    // endregion
-
     /**
-     * Constructor de la clase model.Jugador
+     * Constructor de la clase Jugador
      * @param nombre del jugador
      */
     public Jugador(String nombre) {
-        // TODO 42: model.Jugador
+        // TODO 42: Jugador
     }
 
     /**
