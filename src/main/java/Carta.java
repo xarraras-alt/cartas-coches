@@ -103,6 +103,16 @@ public class Carta {
      */
     public boolean gana(Carta otra, int caracteristica) {
         // TODO 16: gana
+        switch (caracteristica) {
+            case MOTOR:
+                return this.motor >= otra.motor;
+            case POTENCIA:
+                return this.potencia >= otra.potencia;
+            case VELOCIDAD:
+                return this.velocidad >= otra.velocidad;
+            case CONSUMO:
+                return this.consumo <= otra.consumo;
+        }
         return false;
     }
 
@@ -111,6 +121,14 @@ public class Carta {
      */
     public void pintar() {
         // TODO 17: pintar
+        System.out.println("|----------------------|");
+        System.out.printf("|%-22s|\n", nombre + ", (" + pais + ")");
+        System.out.println("|----------------------|");
+        System.out.printf("|%-22s|\n","|Motor: " + motor + " cc");
+        System.out.printf("|%-22s|\n","|Potencia: " + potencia + " CV");
+        System.out.printf("|%-22s|\n","|Velocidad: " + velocidad + " km/h");
+        System.out.printf("|%-22s|\n","|Consumo: " + consumo + " l");
+        System.out.println("|----------------------|");
     }
 
 }
