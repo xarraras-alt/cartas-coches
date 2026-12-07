@@ -1,7 +1,9 @@
 package model;
 
+import model.Carta;
+
 /**
- * Clase model.Jugador que representa a un jugador de un juego de cartas de coches.
+ * Clase Jugador que representa a un jugador de un juego de cartas de coches.
  * Tiene un nombre y 4 cartas, junto con un contador de cartas.
  * El jugador puede sacar una carta si tiene cartas y
  * meter una carta si tiene menos de 4 cartas.
@@ -10,13 +12,25 @@ package model;
 public class Jugador {
 
     // TODO 41: atributos
+    private String nombre;
+    private Carta carta1;
+    private Carta carta2;
+    private Carta carta3;
+    private Carta carta4;
+    private int numeroCartas;
 
     /**
-     * Constructor de la clase model.Jugador
+     * Constructor de la clase Jugador
      * @param nombre del jugador
      */
     public Jugador(String nombre) {
-        // TODO 42: model.Jugador
+        // TODO 42: Jugador
+        this.nombre = nombre;
+        carta1 = null;
+        carta2 = null;
+        carta3 = null;
+        carta4 = null;
+        numeroCartas = 0;
     }
 
     /**
@@ -25,11 +39,19 @@ public class Jugador {
      */
     // TODO 43.1: getter 1
 
+    public String getNombre() {
+        return nombre;
+    }
+
     /**
      * Devuelve el número de cartas por jugar del jugador
      * @return
      */
     // TODO 43.2: getter 2
+
+    public int getNumeroCartas() {
+        return numeroCartas;
+    }
 
     /**
      * Según el número de cartas que tenga el jugador
@@ -38,6 +60,17 @@ public class Jugador {
      */
     public void meterCarta(Carta carta) {
         // TODO 44: meterCarta
+        numeroCartas++;
+        switch (numeroCartas) {
+            case 1:
+                carta1 = carta;
+            case 2:
+                carta2 = carta;
+            case 3:
+                carta3 = carta;
+            case 4:
+                carta4 = carta;
+        }
     }
 
     /**
@@ -51,7 +84,16 @@ public class Jugador {
      */
     public Carta sacarCarta() {
         // TODO 45: sacarCarta
-        return null;
+        Carta carta =
+                switch (numeroCartas) {
+                    case 1 -> carta1;
+                    case 2 -> carta2;
+                    case 3 -> carta3;
+                    case 4 -> carta4;
+                    default -> null;
+                };
+        numeroCartas--;
+        return carta;
     }
 
 }
