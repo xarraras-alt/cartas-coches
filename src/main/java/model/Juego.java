@@ -1,14 +1,26 @@
 package model;
 
+import java.util.Scanner;
+
 /**
  * Clase que representa un juego de cartas de coches que tiene todos los elementos
  * necesarios para jugar una partida completa según las reglas establecidas.
  */
 public class Juego {
 
-    // region Atributos
     // TODO 51: atributos
-    // endregion
+    private Jugador jugador1;
+    private Jugador jugador2;
+    private Jugador jugador3;
+    private Jugador jugador4;
+
+    private Baraja baraja;
+
+    private int turno;
+    private int contador1;
+    private int contador2;
+    private int contador3;
+    private int contador4;
 
     /**
      * Imprime un mensaje de presentación del juego
@@ -26,24 +38,24 @@ public class Juego {
      */
     public void crearJugadores() {
         // TODO 52: Descomentar y adaptar el código a los atributos de la clase model.Juego
-//        Scanner teclado = new Scanner(System.in);
-//        String nombre;
-//
-//        System.out.print("Nombre del jugador 1: ");
-//        nombre = teclado.nextLine();
-//        jugador1 = new model.Jugador(nombre);
-//
-//        System.out.print("Nombre del jugador 2: ");
-//        nombre = teclado.nextLine();
-//        jugador2 = new model.Jugador(nombre);
-//
-//        System.out.print("Nombre del jugador 3: ");
-//        nombre = teclado.nextLine();
-//        jugador3 = new model.Jugador(nombre);
-//
-//        System.out.print("Nombre del jugador 4: ");
-//        nombre = teclado.nextLine();
-//        jugador4 = new model.Jugador(nombre);
+        Scanner teclado = new Scanner(System.in);
+        String nombre;
+
+        System.out.print("Nombre del jugador 1: ");
+        nombre = teclado.nextLine();
+        jugador1 = new model.Jugador(nombre);
+
+        System.out.print("Nombre del jugador 2: ");
+        nombre = teclado.nextLine();
+        jugador2 = new model.Jugador(nombre);
+
+        System.out.print("Nombre del jugador 3: ");
+        nombre = teclado.nextLine();
+        jugador3 = new model.Jugador(nombre);
+
+        System.out.print("Nombre del jugador 4: ");
+        nombre = teclado.nextLine();
+        jugador4 = new model.Jugador(nombre);
     }
 
     /**
@@ -53,6 +65,16 @@ public class Juego {
      */
     public Jugador getJugador(int numeroJugador) {
         // TODO 53: getJugador
+        switch (numeroJugador) {
+            case 1:
+                return jugador1;
+            case 2:
+                return jugador2;
+            case 3:
+                return jugador3;
+            case 4:
+                return jugador4;
+        }
         return null;
     }
 
@@ -63,6 +85,16 @@ public class Juego {
      */
     public void setJugador(Jugador jugador, int numeroJugador) {
         // TODO 54: setJugador
+        switch (numeroJugador) {
+            case 1:
+                jugador1 = jugador;
+            case 2:
+                jugador2 = jugador;
+            case 3:
+                jugador3 = jugador;
+            case 4:
+                jugador4 = jugador;
+        }
     }
 
     /**
@@ -70,12 +102,18 @@ public class Juego {
      * @return
      */
     // TODO 55: getTurno
+    public int getTurno() {
+        return turno;
+    }
 
     /**
      * Asigna el turno actual, 1 para el jugador 1, 2 para el jugador 2, etc.
      * @param turno número del turno actual
      */
     // TODO 56: setTurno
+    public void setTurno(int turno) {
+        this.turno = turno;
+    }
 
     /**
      * Reparte las cartas entre los jugadores.
@@ -85,6 +123,18 @@ public class Juego {
      */
     public void repartirCartas() {
         // TODO 56: repartirCartas
+        turno = 0;
+        Baraja baraja = new Baraja();
+        int numeroJugador = 0;
+        for (int i = 0; i < Baraja.NUM_CARTAS; i++) {
+            numeroJugador++;
+            if (numeroJugador > 4) {
+                numeroJugador = 1;
+            }
+            Jugador jugador = getJugador(numeroJugador);
+            Carta carta = baraja.sacarCarta();
+            jugador.meterCarta(carta);
+        }
     }
 
     /**
@@ -110,6 +160,18 @@ public class Juego {
      */
     public void jugarJugada() {
         // TODO 56: jugarJugada
+        turno++;
+        Carta carta1 = jugador1.sacarCarta();
+        Carta carta2 = jugador2.sacarCarta();
+        Carta carta3 = jugador3.sacarCarta();
+        Carta carta4 = jugador4.sacarCarta();
+        Jugada jugada = new Jugada(carta1, carta2, carta3, carta4);
+        jugada.pintarCarta(turno);
+        int caracteristica = pedirCaracteristica();
+        jugada.pintaCartas();
+        int ganadores = jugada.ganadores(caracteristica);
+        actualizarContadores(ganadores);
+        mostrarGanadores(ganadores);
     }
 
     /**
@@ -119,19 +181,18 @@ public class Juego {
      */
     public int pedirCaracteristica() {
         // TODO 57: Descomentar y adaptar el código a los atributos de la clase model.Juego
-//        String nombre = getJugador(turno).getNombre();
-//        System.out.println(nombre + ", elige característica");
-//        Scanner teclado = new Scanner(System.in);
-//        int caracteristica;
-//        System.out.print("1. Motor    ");
-//        System.out.print("2. Potencia    ");
-//        System.out.print("3. Velocidad    ");
-//        System.out.print("4. Consumo    ");
-//        System.out.println();
-//        System.out.print("Característica [1-4]: ");
-//        caracteristica = teclado.nextInt();
-//        return caracteristica;
-        return 0;
+        String nombre = getJugador(turno).getNombre();
+        System.out.println(nombre + ", elige característica");
+        Scanner teclado = new Scanner(System.in);
+        int caracteristica;
+        System.out.print("1. Motor    ");
+        System.out.print("2. Potencia    ");
+        System.out.print("3. Velocidad    ");
+        System.out.print("4. Consumo    ");
+        System.out.println();
+        System.out.print("Característica [1-4]: ");
+        caracteristica = teclado.nextInt();
+        return caracteristica;
     }
 
     /**
@@ -143,6 +204,19 @@ public class Juego {
      */
     public void actualizarContadores(int ganadores) {
         // TODO 58: actualizarContadores
+        int g = ganadores;
+        if ((g & 1) == 1) {
+            contador1++;
+        }
+        if ((g & 2) == 2) {
+            contador2++;
+        }
+        if ((g & 4) == 4) {
+            contador3++;
+        }
+        if ((g & 8) == 8) {
+            contador4++;
+        }
     }
 
     /**
@@ -152,6 +226,20 @@ public class Juego {
      */
     public void mostrarGanadores(int ganadores) {
         // TODO 59: mostrarGanadores
+        String nombres = "";
+        if ((ganadores & 1) == 1) {
+            nombres += jugador1.getNombre() + " ";
+        }
+        if ((ganadores & 2) == 2) {
+            nombres += jugador2.getNombre() + " ";
+        }
+        if ((ganadores & 4) == 4) {
+            nombres += jugador3.getNombre() + " ";
+        }
+        if ((ganadores & 8) == 8) {
+            nombres += jugador4.getNombre() + " ";
+        }
+        System.out.println("Ganador(es) de la jugada: " + nombres);
     }
 
     /**
@@ -161,6 +249,13 @@ public class Juego {
      */
     public void mostrarResultados() {
         // TODO 60: mostrarResultados
+        System.out.println("Resultados:");
+        System.out.println("-".repeat(20));
+        System.out.println(jugador1.getNombre() + " ha ganado: " + contador1);
+        System.out.println(jugador2.getNombre() + " ha ganado: " + contador2);
+        System.out.println(jugador3.getNombre() + " ha ganado: " + contador3);
+        System.out.println(jugador4.getNombre() + " ha ganado: " + contador4);
+        System.out.println("-".repeat(20));
     }
 
 }

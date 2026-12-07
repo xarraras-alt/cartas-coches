@@ -1,5 +1,7 @@
 package app;
 
+import model.Juego;
+
 public class Main {
 
     public static void main(String[] args) {

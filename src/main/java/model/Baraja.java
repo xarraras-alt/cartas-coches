@@ -11,7 +11,7 @@ public class Baraja {
 
     /** Número de cartas totales de la baraja */
     // TODO 21: constante
-    private final static int NUM_CARTAS = 16;
+    public final static int NUM_CARTAS = 16;
 
     /** Posición de la carta que se va a sacar, la primera es la uno. */
     // TODO 22: atributos
